@@ -1,11 +1,11 @@
 {
-  "version": "4.23118.0",
+  "version": "20.12914.0",
   "x86_64-linux": {
-    "url": "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_4.23118.0_amd64.deb",
-    "sha256": "1ad996e8caab05c9b374646051c40cb6bb9d84f371756f15b8d3728897515a97"
+    "url": "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_20.12914.0_amd64.deb",
+    "sha256": "eba23f1f2c15e93b358158a7f6a74507b865f77c7aabdd56d8d7aecab01f06ba"
   },
   "aarch64-linux": {
-    "url": "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_4.23118.0_arm64.deb",
-    "sha256": "b4c04e08338b321f5c02543ab6be819cbb9f38ef051a3e7d8ffdc5b4d5248ea4"
+    "url": "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_20.12914.0_arm64.deb",
+    "sha256": "af7de212e15b2a93118597d3c046428ec3433d68395f4643a5fcb0294fe0db14"
   }
 }
